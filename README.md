@@ -1,17 +1,26 @@
-# tap_like
+# TapLike
 
-A new Flutter project.
+App Flutter simple que practica **StatefulWidget** y el manejo de estado con `setState()`.
 
-## Getting Started
+## 📱 ¿Qué hace?
 
-This project is a starting point for a Flutter application.
+Combina dos interacciones sobre estado:
+- Un botón de "me gusta" (❤️) que cambia de ícono al presionarlo.
+- Un contador que sube o baja con botones "+" y "-".
 
-A few resources to get you started if this is your first Flutter project:
+Cada interacción actualiza la interfaz en tiempo real usando `setState()`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🎯 Tema practicado
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **StatefulWidget**: separación entre el widget y su estado (`State<ContadorPage>`).
+- **setState()**: cómo y cuándo usarlo para refrescar la UI.
+- Manejo de variables de estado (`bool`, `int`) dentro de un widget con estado.
+
+## 🛠️ Tecnologías
+
+- Flutter
+- Dart
+
+## 📂 Estructura
+
+Todo el código vive en un único archivo: `lib/main.dart`.
